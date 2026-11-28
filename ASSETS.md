@@ -33,3 +33,6 @@ LayeredScene reutiliza los recortes ilustrativos producto-calentadores-solares.w
 ## Portones y soluciones adicionales
 
 Se revisó el inventario de 88 imágenes: no hay instalaciones identificables de portones, alarmas, videoporteros, bombas ni redes. Las galerías reales se limitan ahora a los servicios solares y de climatización. El portón es una ilustración de equipo generada con image_gen tomando el icono de portón del cartel original (foto 063) como referencia de categoría y estilo, sin inventar una obra propia. PNG fuente en design-assets/portones-electricos.png y WebP en public/images/services/producto-portones-electricos.webp. Las soluciones adicionales usan iconos geométricos SVG y textos de consulta, sin fotos de instalaciones ajenas.
+
+## Fotografías nuevas recibidas el 28 de noviembre de 2026
+Cinco fotos descargadas de WhatsApp se agregaron al final de las galerías por orden de descarga. IDs 101 y 105 son de paneles solares. IDs 102, 103 y 104 son de climatización. Los originales JPEG se conservan en design-assets/experience-recent. El sitio usa variantes WebP completas y miniaturas WebP con el mismo ID. No se retocaron ni se añadieron descripciones comerciales.

@@ -139,3 +139,252 @@
 
 .catalog-filters-basic{grid-template-columns:2fr 1fr}
 @media(max-width:700px){.catalog-filters-basic{grid-template-columns:1fr}.catalog-filters-basic .catalog-search{grid-column:auto}}
+
+/* Dark landing and shared contact actions. */
+.home-header,.home-layout,.service-grid{background:#171720;color:#fff}
+.home-header .brand-lockup img{filter:invert(1)}
+.home-header .brand-lockup>span{color:#c7c7cf}
+.home-header .contact-link{color:#171720}
+.service-grid{gap:3px}
+.service-panel::after{content:"";position:absolute;inset:0;z-index:-1;background:#17172038;pointer-events:none}
+.intersection-brand{width:min(340px,45vw);gap:7px}
+.intersection-brand .intersection-symbol{width:124px;height:116px;filter:none}
+.intersection-brand .intersection-wordmark{width:255px;max-width:100%;height:37px;filter:invert(1)}
+.brand-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.brand-links a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 11px;border:1px solid #ffffff55;border-radius:7px;background:#171720;color:#fff;font-size:13px}
+.brand-links a:hover{background:#343440}
+.brand-links svg{width:18px;height:18px}
+.brand-links .brand-whatsapp{background:#166343;border-color:#50af81}
+.intersection-brand:not(.settled) .brand-links{visibility:hidden}
+.intersection-brand.settled .brand-links{pointer-events:auto}
+.mobile-brand-links{display:none}
+.service-detail>.detail-copy{grid-column:1/-1;width:min(100%,1080px);margin-inline:auto}
+.experience-hero{background:#171720;color:white;padding:24px 0 16px;border:0}
+.experience-hero .experience-heading{margin-bottom:12px;align-items:center}
+.experience-hero h2{font-size:clamp(22px,3vw,38px);margin:0}
+.experience-hero .experience-track{gap:0;padding-inline:6vw;scroll-snap-type:x mandatory;scrollbar-color:#787881 #171720;overflow-x:auto}
+.experience-hero .experience-photo{flex:0 0 100%;width:100%;scroll-snap-align:start}
+.experience-hero .experience-image{height:clamp(230px,46svh,520px);background:#22222d}
+.experience-hero .experience-image img{object-fit:contain}
+.experience-hero .gallery-pause{width:auto;padding-inline:10px}
+@media(max-width:700px){
+ .intersection-brand{width:min(260px,79vw)}
+ .mobile-brand-links{display:flex;align-items:center;justify-content:center;gap:14px;padding:22px 12px}
+ .mobile-brand-links img{flex-shrink:0}
+ .experience-hero .experience-track{padding-inline:24px}
+ .experience-hero .experience-photo{flex:0 0 100%;width:100%}
+ .experience-hero .experience-heading{gap:8px;margin-inline:16px}
+ .experience-hero .gallery-controls{flex-shrink:0}
+}
+.home-layout .service-panel{--stage:#1e1e29;color:#fff}
+.home-layout .service-panel .panel-content p{color:#d8d8e0}
+.home-layout .panel-arrow{border-color:#aaaab4}
+.intersection-brand.settled{cursor:default}
+.intersection-brand.settled .intersection-symbol{filter:drop-shadow(0 2px 5px #171720)}
+.intersection-brand.settled .intersection-wordmark{filter:invert(1) drop-shadow(0 1px 3px #171720)}
+
+
+/* Keep the central mark and its three links inside the crossing between panels. */
+.intersection-brand{width:min(440px,48vw);gap:8px}
+.intersection-lockup{display:flex;align-items:center;justify-content:center;gap:12px}
+.intersection-brand .intersection-symbol{width:78px;height:74px}
+.intersection-brand .intersection-wordmark{width:220px;height:32px}
+.brand-links{flex-wrap:nowrap;gap:6px}
+.brand-links a{min-height:40px;padding-inline:9px;font-size:12px;white-space:nowrap}
+.brand-links a:nth-child(2){background:#173a61;border-color:#55708d}
+.brand-links a:nth-child(2):hover{background:#214a77}
+.brand-links a svg{flex-shrink:0}
+@media(max-width:700px){.intersection-lockup{gap:8px}.intersection-brand .intersection-symbol{width:66px;height:62px}.intersection-brand .intersection-wordmark{width:175px;height:26px}.brand-links a{min-height:38px;padding-inline:7px;font-size:11px}}
+
+/* Keep the center identity clear of the solar and gate product renders. */
+@media(min-width:701px){
+ .service-grid{grid-template-areas:"solar air" "gate cameras"}
+ #panel-paneles-solares{grid-area:solar}
+ #panel-aire-acondicionado{grid-area:air}
+ #panel-portones-electricos{grid-area:gate}
+ #panel-camaras-de-seguridad{grid-area:cameras}
+ .home-layout .paneles-solares .product-foreground,
+ .home-layout .portones-electricos .product-foreground{width:46%;height:82%;right:18%;top:9%}
+ .home-layout .camaras-de-seguridad .product-foreground{width:49%;height:82%;right:2%;top:9%}
+}
+.intersection-brand{width:min(320px,42vw);gap:6px}
+.intersection-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.intersection-brand .intersection-symbol{width:66px;height:62px}
+.intersection-brand .intersection-wordmark{width:230px;max-width:100%;height:34px}
+.brand-links{width:100%;max-width:310px;justify-content:center;flex-wrap:wrap;gap:5px}
+.brand-links a{min-height:38px;padding-inline:8px;font-size:11px}
+.brand-links a:nth-child(2){background:#292b35;border-color:#777985}
+.brand-links a:nth-child(2):hover{background:#3a3c48}
+@media(max-width:700px){
+ .intersection-brand{width:min(260px,79vw)}
+ .intersection-brand .intersection-symbol{width:60px;height:56px}
+ .intersection-brand .intersection-wordmark{width:205px;height:30px}
+ .brand-links{max-width:260px;gap:5px}
+ .brand-links a{min-height:38px;padding-inline:7px;font-size:11px}
+}
+
+/* Anchor the atom itself at the four-panel crossing; let the lockup descend below it. */
+.intersection-brand.settled{top:50%;transform:translateX(-50%)}
+.intersection-brand.settled .intersection-lockup{display:contents}
+.intersection-brand.settled .intersection-symbol{position:absolute;left:50%;top:0;transform:translate(-50%,-50%)}
+.intersection-brand.settled .intersection-wordmark{display:block;margin-top:37px}
+@media(min-width:701px){
+ .intersection-brand{width:min(370px,36vw);gap:7px}
+ .intersection-brand.settled .intersection-symbol{width:104px;height:96px}
+ .intersection-brand.settled .intersection-wordmark{width:255px;height:37px;margin-top:55px}
+ .intersection-brand.settled .brand-links{width:100%;max-width:none;flex-wrap:nowrap;gap:5px}
+ .intersection-brand.settled .brand-links a{min-height:42px;padding-inline:8px;font-size:11px}
+ .home-layout .camaras-de-seguridad .panel-content{
+  justify-content:flex-end;
+  padding:0 0 42px clamp(88px,7vw,128px);
+  transform:none;
+ }
+}
+
+/* Final desktop composition: the atom never changes its anchor during the entrance. */
+@media(min-width:701px){
+ .intersection-brand{transform:translateX(-50%);transform-origin:50% 0}
+ .intersection-brand.opening{transform:translateX(-50%) scale(1.02);transform-origin:50% 0}
+ .intersection-brand.opening .intersection-symbol{animation:none}
+ .intersection-brand.settled{transform:translateX(-50%);transform-origin:50% 0}
+ .intersection-brand{width:min(390px,38vw)}
+ .intersection-brand .intersection-lockup{display:contents}
+ .intersection-brand .intersection-symbol{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);width:108px;height:100px}
+ .intersection-brand .intersection-wordmark{width:255px;height:37px;margin-top:55px}
+ .intersection-brand.settled .brand-links{max-width:none;display:grid;grid-template-columns:max-content max-content;justify-content:center;gap:5px}
+ .intersection-brand.settled .brand-links a{font-size:10.5px;padding-inline:7px}
+ .intersection-brand.settled .brand-links a:last-child{grid-column:1/-1;justify-self:center}
+ .home-layout .portones-electricos .product-foreground{width:45%;right:24%;height:80%;top:10%}
+ .home-layout .camaras-de-seguridad .product-foreground{width:42%;height:76%;right:2%;top:12%}
+ .home-layout .portones-electricos .panel-content{justify-content:flex-end;padding-bottom:42px}
+ .home-layout .portones-electricos .panel-content p{max-width:20ch}
+ .home-layout .camaras-de-seguridad .panel-content{
+  width:48%;
+  justify-content:flex-end;
+  padding:0 0 42px clamp(150px,9.8vw,190px);
+  transform:none;
+ }
+ .home-layout .camaras-de-seguridad h2{font-size:clamp(34px,2.2vw,42px);max-width:12ch}
+ .home-layout .camaras-de-seguridad .panel-content p{max-width:24ch}
+}
+@media(max-width:700px){
+ .home-layout{display:flex;flex-direction:column}
+ .mobile-brand-links{order:1;width:100%;padding:10px 16px;background:#171720}
+ .mobile-brand-links .brand-links{display:grid;grid-template-columns:max-content max-content;justify-content:center;gap:5px;width:100%;max-width:none}
+ .mobile-brand-links .brand-links a{min-height:38px;padding-inline:9px;font-size:11px}
+ .mobile-brand-links .brand-links a:last-child{grid-column:1/-1;justify-self:center}
+ .service-grid{order:2}
+}
+@media(min-width:701px){
+ /* Mirror the right-hand panels: copy sits outside, imagery faces the center. */
+ .home-layout .aire-acondicionado .product-foreground{width:46%;height:80%;left:2%;right:auto;top:10%}
+ .home-layout .camaras-de-seguridad .product-foreground{width:42%;height:76%;left:16%;right:auto;top:12%}
+ .home-layout .aire-acondicionado .panel-content,
+ .home-layout .camaras-de-seguridad .panel-content{
+  margin-left:auto;
+  align-items:flex-end;
+  text-align:right;
+  padding-left:0;
+  padding-right:clamp(30px,3vw,48px);
+ }
+ .home-layout .aire-acondicionado .panel-content{width:38%;justify-content:center}
+ .home-layout .aire-acondicionado .panel-content p{max-width:24ch;text-align:right}
+ .home-layout .aire-acondicionado .panel-action,
+ .home-layout .camaras-de-seguridad .panel-action{justify-content:flex-end}
+ .home-layout .camaras-de-seguridad .panel-content{width:36%;justify-content:flex-end;padding-bottom:42px}
+ .home-layout .camaras-de-seguridad h2{max-width:12ch;text-align:right}
+ .home-layout .camaras-de-seguridad .panel-content p{max-width:24ch;text-align:right}
+}
+
+/* Service detail: restore the original left-image / right-copy composition. */
+.service-detail.has-experience>.experience-detail-gallery{
+ grid-column:1;
+ grid-row:1;
+ display:flex;
+ flex-direction:column;
+ min-width:0;
+ min-height:620px;
+ padding:26px clamp(22px,3vw,48px);
+ overflow:hidden;
+ background:#171720;
+ color:#fff;
+ border:0;
+}
+.service-detail.has-experience>.detail-copy{grid-column:2;grid-row:1;width:auto;max-width:none;margin:0}
+.experience-detail-gallery .experience-heading{align-items:center;gap:12px;margin:0 0 16px}
+.experience-detail-gallery h2{font-size:clamp(25px,2.6vw,38px);margin:0;color:#fff}
+.experience-detail-gallery .gallery-controls{gap:7px}
+.experience-detail-gallery .gallery-controls button{
+ min-width:42px;
+ min-height:42px;
+ padding:0 10px;
+ border:1px solid #8d8d99;
+ border-radius:6px;
+ background:#282832;
+ color:#fff;
+}
+.experience-detail-gallery .gallery-controls .gallery-pause{min-width:82px;font-size:12px}
+.experience-detail-gallery .gallery-controls button:disabled{opacity:.6;color:#dedee5}
+.experience-detail-gallery .gallery-controls button:hover:not(:disabled){background:#ff6900;border-color:#ff6900;color:#171720}
+.experience-detail-gallery .experience-track{
+ flex:none;
+ height:clamp(360px,46svh,480px);
+ min-height:0;
+ display:flex;
+ gap:0;
+ padding:0;
+ overflow-x:auto;
+ overflow-y:hidden;
+ scroll-snap-type:x mandatory;
+ scrollbar-width:none;
+}
+.experience-detail-gallery .experience-track::-webkit-scrollbar{display:none}
+.experience-detail-gallery .experience-photo{flex:0 0 100%;width:100%;height:100%;min-width:0;scroll-snap-align:start}
+.experience-detail-gallery .experience-image{height:100%;min-height:0;background:#171720}
+.experience-detail-gallery .experience-image img{object-fit:contain;object-position:center}
+.experience-detail-gallery .photo-expand{z-index:2;right:18px;bottom:24px}
+.service-detail:not(.has-experience)>.detail-copy{grid-column:1/-1}
+@media(max-width:700px){
+ .service-detail.has-experience>.experience-detail-gallery{grid-column:1;grid-row:1;min-height:480px;padding:22px 18px}
+ .service-detail.has-experience>.detail-copy{grid-column:1;grid-row:2}
+ .experience-detail-gallery .experience-heading{margin:0 0 12px;align-items:center}
+ .experience-detail-gallery h2{font-size:27px}
+ .experience-detail-gallery .gallery-controls{gap:5px}
+ .experience-detail-gallery .gallery-controls button{min-width:38px;min-height:38px;padding:0 8px}
+ .experience-detail-gallery .gallery-controls .gallery-pause{min-width:74px;font-size:11px}
+ .experience-detail-gallery .experience-track{height:clamp(300px,45svh,400px)}
+ .experience-detail-gallery .experience-image{min-height:0}
+}
+/* Keep service detail within one screen; the photo and service copy share that space. */
+@media(min-width:701px){
+ .service-detail.has-experience{
+  height:auto;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-rows:calc(100svh - var(--header-height));
+  overflow:visible;
+ }
+ .service-detail.has-experience>.experience-detail-gallery{height:100%;min-height:0;padding:clamp(18px,2vw,32px)}
+ .service-detail.has-experience>.detail-copy{height:100%;min-height:0;overflow-y:auto;padding:clamp(20px,3vw,48px)}
+ .experience-detail-gallery{display:grid;grid-template-rows:auto minmax(0,1fr)}
+ .experience-detail-gallery .experience-track{height:100%;min-height:0;flex:none}
+}
+@media(max-width:700px){
+ .service-detail.has-experience{
+  height:auto;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:minmax(280px,44svh) minmax(0,calc(100svh - var(--header-height) - 44svh));
+  overflow:visible;
+ }
+ .service-detail.has-experience>.experience-detail-gallery{height:100%;min-height:0;padding:14px 16px 12px}
+ .service-detail.has-experience>.detail-copy{height:100%;min-height:0;overflow-y:auto;padding:12px 20px 22px}
+ .service-detail.has-experience .detail-copy h1{font-size:clamp(28px,7vw,36px);margin:12px 0 8px}
+ .service-detail.has-experience .detail-copy p{font-size:13px;line-height:1.45;margin-block:8px}
+ .service-detail.has-experience .detail-copy .detail-intro{font-size:16px;line-height:1.35}
+ .service-detail.has-experience .detail-copy ul{margin:10px 0;font-size:12px}
+ .service-detail.has-experience .detail-copy li{padding:7px 0}
+ .service-detail.has-experience .detail-copy .primary-link{padding:11px 14px;font-size:12px}
+ .service-detail.has-experience .detail-copy .call-link{margin-top:6px;font-size:12px}
+ .experience-detail-gallery{display:grid;grid-template-rows:auto minmax(0,1fr)}
+ .experience-detail-gallery .experience-track{height:100%;min-height:0;flex:none}
+ .experience-detail-gallery .experience-image{height:100%;min-height:0}
+}

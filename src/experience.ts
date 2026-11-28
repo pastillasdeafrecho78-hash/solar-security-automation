@@ -1,5 +1,40 @@
 export const experiencePhotos = [
   {
+    "id": 101,
+    "group": "solar",
+    "title": "Instalación de paneles solares en azotea",
+    "width": 773,
+    "height": 573
+  },
+  {
+    "id": 102,
+    "group": "aire",
+    "title": "Unidad exterior LG de aire acondicionado",
+    "width": 1269,
+    "height": 1280
+  },
+  {
+    "id": 103,
+    "group": "aire",
+    "title": "Revisión de equipos exteriores de aire acondicionado",
+    "width": 1280,
+    "height": 1273
+  },
+  {
+    "id": 104,
+    "group": "aire",
+    "title": "Instalación de aire acondicionado en interior",
+    "width": 966,
+    "height": 1280
+  },
+  {
+    "id": 105,
+    "group": "solar",
+    "title": "Instalación de paneles solares sobre cubierta",
+    "width": 969,
+    "height": 1280
+  },
+  {
     "id": 1,
     "group": "solar",
     "title": "Arreglo fotovoltaico en azotea",
@@ -187,5 +222,5 @@ export const experiencePhotos = [
     "title": "Entrega de equipos de climatización",
     "width": 1280,
     "height": 960
-  }
+  },
 ] as const;

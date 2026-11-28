@@ -1,5 +1,6 @@
 import { services, type Service } from "../services";
 import { Arrow } from "./Arrow";
+import { BrandLinks } from "./BrandLinks";
 import { BrandArrival } from "./BrandArrival";
 import { SceneImage } from "./SceneImage";
 export function ServiceGrid({onSelect}: {onSelect:(service:Service)=>void}) {
@@ -12,6 +13,6 @@ export function ServiceGrid({onSelect}: {onSelect:(service:Service)=>void}) {
    </a>)}
    <BrandArrival/>
   </div>
-  <a className="mobile-more-solutions" id="more-solutions-mobile" href="#mas-soluciones"><img src="/brand/simbolo.svg" alt="" width="52" height="50"/><span><strong>Más soluciones</strong><small>Accesos, bombeo solar e internet</small></span><Arrow/></a>
+  <div className="mobile-brand-links"><BrandLinks mobile/></div>
  </section>;
 }

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Arrow } from "./Arrow";
+import { BrandLinks } from "./BrandLinks";
 let arrivalPlayed=false;
 function shouldPlay(){
  return !arrivalPlayed && !matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -21,12 +21,13 @@ export function BrandArrival(){
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[]);
  return <>
-  <svg className="brand-outline-defs" width="0" height="0" aria-hidden="true"><defs><filter id="brand-background-outline" x="-15%" y="-30%" width="130%" height="160%" colorInterpolationFilters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="1.6" result="expanded"/><feFlood floodColor="#f1f1ed" result="outlineColor"/><feComposite in="outlineColor" in2="expanded" operator="in" result="outline"/><feMerge><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
   {phase!=="settled" && <div className={`brand-arrival-veil ${phase}`} aria-hidden="true"/>}
-  <a id="more-solutions-desktop" href="#mas-soluciones" className={`intersection-brand ${phase}`} aria-label="Más soluciones de Solar Security Automation" tabIndex={phase === "settled" ? 0 : -1} aria-hidden={phase !== "settled"}>
-   <img className="intersection-symbol" src="/brand/simbolo.svg" alt="" width="90" height="84"/>
-   <img className="intersection-wordmark" src="/brand/nombre.svg" alt="" width="190" height="28"/>
-   <span className="intersection-cta">Más soluciones <Arrow/></span>
-  </a>
+  <div className={`intersection-brand ${phase}`} inert={phase !== "settled"}>
+   <div className="intersection-lockup">
+    <img className="intersection-symbol" src="/brand/simbolo.svg" alt="" width="88" height="82"/>
+    <img className="intersection-wordmark" src="/brand/nombre.svg" alt="Solar Security Automation" width="220" height="32"/>
+   </div>
+   <BrandLinks/>
+  </div>
  </>;
 }

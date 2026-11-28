@@ -1,6 +1,7 @@
 export const BRAND = "Solar Security Automation";
 export const PHONE_DISPLAY = "418 103 4746";
 export const PHONE_TEL = "+524181034746";
+export const FACEBOOK_URL = "https://www.facebook.com/ssa37800/";
 export const WHATSAPP = "524181034746";
 export const CITY = "Dolores Hidalgo, Gto";
 export const ADDRESS = "Yuriria 24";
