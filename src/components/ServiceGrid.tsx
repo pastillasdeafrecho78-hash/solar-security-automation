@@ -13,6 +13,6 @@ export function ServiceGrid({onSelect}: {onSelect:(service:Service)=>void}) {
    </a>)}
    <BrandArrival/>
   </div>
-  <div className="mobile-brand-links"><BrandLinks mobile/></div>
+  <div className="mobile-brand-links"><img src="/brand/simbolo.svg" alt="" width="48" height="45"/><BrandLinks mobile/></div>
  </section>;
 }
