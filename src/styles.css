@@ -393,6 +393,16 @@
  .experience-detail-gallery .experience-track{height:100%;min-height:0;flex:none}
  .experience-detail-gallery .experience-image{height:100%;min-height:0}
 }
+@media(min-width:701px){
+ .service-detail.has-experience:not(.has-catalog)>.other-services{grid-column:1/-1;grid-row:2}
+ .service-detail.has-catalog>.product-catalog{grid-column:1/-1;grid-row:2}
+ .service-detail.has-catalog>.other-services{grid-column:1/-1;grid-row:3}
+}
+@media(max-width:700px){
+ .service-detail.has-experience:not(.has-catalog)>.other-services{grid-column:1;grid-row:3}
+ .service-detail.has-catalog>.product-catalog{grid-column:1;grid-row:3}
+ .service-detail.has-catalog>.other-services{grid-column:1;grid-row:4}
+}
 
 /* Carry the same deep blue from the gallery through every page surface. */
 :root,body{background:#171720;color:#f4f4f6}

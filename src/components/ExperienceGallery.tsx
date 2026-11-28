@@ -6,9 +6,9 @@ export function ExperienceGallery({serviceId}:{serviceId:string}) {
  const solarPhotos=experiencePhotos.filter(p=>p.group==="solar");
  const airPhotos=experiencePhotos.filter(p=>p.group==="aire");
  const interleave=(first:readonly (typeof experiencePhotos)[number][],second:readonly (typeof experiencePhotos)[number][])=>Array.from({length:Math.max(first.length,second.length)},(_,index)=>[first[index],second[index]]).flat().filter(photo=>photo!==undefined);
- const mixedPhotos=serviceId==="camaras-de-seguridad"
-  ?interleave(airPhotos.slice(1),solarPhotos)
-  :interleave(airPhotos,solarPhotos);
+ const mixedPhotos=serviceId==="portones-electricos"
+  ?interleave(airPhotos.slice(2),solarPhotos)
+  :interleave(airPhotos.slice(1),solarPhotos);
  const photos=group==="mixed"?mixedPhotos:experiencePhotos.filter(p=>p.group===group);
  const [selected,setSelected]=useState<number|null>(null);
  const [edges,setEdges]=useState({start:true,end:false});
