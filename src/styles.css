@@ -198,11 +198,6 @@
 
 /* Keep the center identity clear of the solar and gate product renders. */
 @media(min-width:701px){
- .service-grid{grid-template-areas:"solar air" "gate cameras"}
- #panel-paneles-solares{grid-area:solar}
- #panel-aire-acondicionado{grid-area:air}
- #panel-portones-electricos{grid-area:gate}
- #panel-camaras-de-seguridad{grid-area:cameras}
  .home-layout .paneles-solares .product-foreground,
  .home-layout .portones-electricos .product-foreground{width:46%;height:82%;right:18%;top:9%}
  .home-layout .camaras-de-seguridad .product-foreground{width:49%;height:82%;right:2%;top:9%}
@@ -296,6 +291,65 @@
  .home-layout .camaras-de-seguridad .panel-content{width:36%;justify-content:flex-end;padding-bottom:42px}
  .home-layout .camaras-de-seguridad h2{max-width:12ch;text-align:right}
  .home-layout .camaras-de-seguridad .panel-content p{max-width:24ch;text-align:right}
+}
+
+/* Keep the original four-panel grid and the brand over its intersection. */
+.home-photo-scene{position:absolute;inset:0;overflow:hidden;background:#1e1e29;pointer-events:none;container-type:size}
+.home-photo-scene img{
+ position:absolute;
+ display:block;
+ width:min(46%, 83.28cqh);
+ height:auto;
+ aspect-ratio:1269 / 1280;
+ top:50%;
+ right:5%;
+ transform:translateY(-50%);
+ border-radius:14px;
+ object-fit:cover;
+}
+.home-photo-paneles-solares img{object-position:76% center}
+.home-layout .service-panel:hover .home-photo-scene img{transform:translateY(-50%)}
+.home-photo-aire-acondicionado img{left:5%;right:auto}
+.service-grid .intersection-brand .intersection-symbol{
+ width:138.6px;
+ height:auto;
+ animation:none;
+}
+.service-grid .intersection-brand .intersection-wordmark{
+ width:301.5px;
+ height:auto;
+ margin-top:75px;
+}
+@media(min-width:701px){
+ .service-grid{grid-template-areas:"solar air" "gate cameras"}
+ .service-grid .intersection-brand{width:min(350px,47vw);transform:translateX(-50%)}
+ .home-photo-scene img{top:7%;transform:none}
+ .home-layout .service-panel:hover .home-photo-scene img{transform:none}
+ .home-photo-paneles-solares img{right:14%}
+ .home-photo-aire-acondicionado img{left:14%}
+}
+@media(max-width:700px){
+ .home-photo-scene img{
+  top:137px;
+  left:50%;
+  right:auto;
+  width:min(94%, 228px);
+  transform:translateX(-50%);
+ }
+ .home-layout .service-panel:hover .home-photo-scene img{transform:translateX(-50%)}
+ .service-grid .intersection-brand{
+  position:relative;
+  inset:auto;
+  display:flex;
+  width:100%;
+  padding:24px 12px;
+  opacity:1;
+  transform:none;
+ }
+ .service-grid .intersection-lockup{display:flex;width:100%;gap:8px}
+ .service-grid .intersection-brand .intersection-symbol{position:static;transform:none}
+ .service-grid .intersection-brand .intersection-wordmark{margin:0}
+ .service-grid .intersection-brand .brand-links{max-width:none;flex-wrap:wrap}
 }
 
 /* Service detail: restore the original left-image / right-copy composition. */
@@ -443,4 +497,56 @@
  .mobile-more-solutions{background:#171720;border-color:#383843;color:#f4f4f6}
  .mobile-more-solutions small{color:#c4c4ce}
  .experience-detail-gallery .photo-expand{top:12px;bottom:auto;right:12px}
+}
+
+.air-brand-carousel{
+ width:100%;
+ overflow:hidden;
+ mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+}
+.air-brand-track{
+ display:flex;
+ width:max-content;
+ min-width:200%;
+ animation:air-brand-scroll 18s linear infinite;
+}
+.air-brand-set{
+ display:flex;
+ flex:1 0 50%;
+ align-items:center;
+ justify-content:space-around;
+ gap:22px;
+ margin:0;
+ padding:8px 11px;
+ list-style:none;
+}
+.air-brand-set li{flex-shrink:0}
+.air-brand-set img{
+ display:block;
+ width:76px;
+ height:30px;
+ object-fit:contain;
+}
+.air-brand-directory .air-brand-carousel{
+ max-width:680px;
+ margin-block:18px;
+}
+.air-brand-directory .air-brand-set img{width:116px;height:48px}
+.air-brand-set a{display:block;padding:10px;border-radius:8px}
+.air-brand-set a:is(:hover,:focus-visible){background:#30303d;outline-offset:-2px}
+.air-brand-carousel:hover .air-brand-track{animation-play-state:paused}
+.air-brand-carousel:has(a:focus-visible){overflow:auto;mask-image:none}
+.air-brand-carousel:has(a:focus-visible) .air-brand-track{animation:none;min-width:100%}
+.air-brand-carousel:has(a:focus-visible) .air-brand-repeat{display:none}
+@keyframes air-brand-scroll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+ .air-brand-carousel{overflow:auto;mask-image:none}
+ .air-brand-track{animation:none;min-width:100%}
+ .air-brand-repeat{display:none}
+}
+.air-brand-directory .call-link{display:inline-flex;align-items:center;gap:8px}
+.air-brand-directory svg{width:18px;height:18px}
+@media(max-width:700px){
+ .home-layout .aire-acondicionado{min-height:535px}
+ .home-photo-aire-acondicionado img{top:200px}
 }

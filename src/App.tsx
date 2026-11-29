@@ -25,7 +25,7 @@ export default function App() {
     flushSync(()=>{setActive(next);setMore(nextMore);});
     window.scrollTo({top:next || nextMore ? 0 : origin.current.scroll,behavior:"instant"});
     if(next || nextMore) heading.current?.focus({preventScroll:true});
-    else document.getElementById(origin.current.id === "mas-soluciones" ? (matchMedia("(max-width:700px)").matches ? "more-solutions-mobile" : "more-solutions-desktop") : `panel-${origin.current.id}`)?.focus({preventScroll:true});
+    else document.getElementById(origin.current.id === "mas-soluciones" ? "more-solutions-desktop" : `panel-${origin.current.id}`)?.focus({preventScroll:true});
    };
    if(document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches){
     transition.current=document.startViewTransition(update);

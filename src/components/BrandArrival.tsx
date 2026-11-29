@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { BrandLinks } from "./BrandLinks";
 let arrivalPlayed=false;
 function shouldPlay(){
- return !arrivalPlayed && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+ return !arrivalPlayed && matchMedia("(min-width: 701px) and (prefers-reduced-motion: no-preference)").matches;
 }
 /** The same mark remains at the grid intersection after its backdrop disappears. */
 export function BrandArrival(){
