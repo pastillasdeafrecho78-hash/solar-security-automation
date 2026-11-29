@@ -311,18 +311,18 @@
 .home-layout .service-panel:hover .home-photo-scene img{transform:translateY(-50%)}
 .home-photo-aire-acondicionado img{left:5%;right:auto}
 .service-grid .intersection-brand .intersection-symbol{
- width:138.6px;
+ width:180.18px;
  height:auto;
  animation:none;
 }
 .service-grid .intersection-brand .intersection-wordmark{
- width:301.5px;
+ width:391.95px;
  height:auto;
- margin-top:75px;
+ margin-top:95px;
 }
 @media(min-width:701px){
  .service-grid{grid-template-areas:"solar air" "gate cameras"}
- .service-grid .intersection-brand{width:min(350px,47vw);transform:translateX(-50%)}
+ .service-grid .intersection-brand{width:min(455px,47vw);transform:translateX(-50%)}
  .home-photo-scene img{top:7%;transform:none}
  .home-layout .service-panel:hover .home-photo-scene img{transform:none}
  .home-photo-paneles-solares img{right:14%}
