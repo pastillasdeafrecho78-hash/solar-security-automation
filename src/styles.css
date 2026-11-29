@@ -320,9 +320,17 @@
  height:auto;
  margin-top:95px;
 }
+.service-grid .intersection-brand .brand-links a{
+ min-height:53.2px;
+ padding-inline:9.8px;
+ gap:9.8px;
+ font-size:15.4px;
+}
+.service-grid .intersection-brand .brand-links svg{width:25.2px;height:25.2px}
 @media(min-width:701px){
  .service-grid{grid-template-areas:"solar air" "gate cameras"}
  .service-grid .intersection-brand{width:min(455px,47vw);transform:translateX(-50%)}
+ .service-grid .intersection-brand .brand-links a{min-height:58.8px;font-size:14.7px}
  .home-photo-scene img{top:7%;transform:none}
  .home-layout .service-panel:hover .home-photo-scene img{transform:none}
  .home-photo-paneles-solares img{right:14%}
